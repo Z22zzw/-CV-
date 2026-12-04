@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Remix简历 — 林深 · 像素风格个人简历</title>
+  <meta name="description" content="林深的像素风格个人简历与作品档案，展示 7 年前端架构、设计系统与图形交互实战经验。">
+  <meta property="og:title" content="Remix简历 — 林深 · 像素风格个人简历">
+  <meta property="og:description" content="林深的像素风格个人简历与作品档案，展示 7 年前端架构、设计系统与图形交互实战经验。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/index.css">
+</head>
+<body data-surface="sodium">
+  <a class="skip-link" href="#main">跳至正文内容</a>
+
+  <header class="site-header" role="banner" data-surface="sodium" id="site-header">
+    <div class="grid header-grid">
+      <a class="logo-link" href="#/" aria-label="返回简历首页" id="header-logo-link"></a>
+      <nav class="main-nav" aria-label="主导航" id="header-nav"></nav>
+      <div class="header-actions-desktop">
+        <a class="btn-primary btn-sm t-small" href="#/contact"><span>联系与导出</span></a>
+      </div>
+      <div class="menu-btn-wrap">
+        <button type="button" class="menu-btn t-micro" id="menu-open-btn" aria-expanded="false" aria-controls="menu">菜单</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu-overlay" id="menu" role="dialog" aria-modal="true" aria-label="移动端导航菜单" data-surface="sodium">
+    <div class="menu-overlay-top grid">
+      <span class="col-1-3 t-micro">站点导航</span>
+      <div class="menu-btn-wrap">
+        <button type="button" class="menu-btn t-micro" id="menu-close-btn">关闭</button>
+      </div>
+    </div>
+    <div class="grid">
+      <nav class="menu-overlay-links col-full" aria-label="移动端导航" id="menu-nav"></nav>
+      <div class="menu-overlay-footer col-full">
+        <button type="button" class="btn-text t-small u-anim" id="motion-toggle-mobile" aria-pressed="true">动效：开启</button>
+        <a class="btn-primary t-small" href="#/contact" id="menu-contact-btn"><span>联系与导出</span></a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1"></main>
+
+  <div id="print-resume-sheet" class="print-only" aria-hidden="true"></div>
+
+  <footer class="site-footer" role="contentinfo" data-surface="ink" id="site-footer"></footer>
+
+  <button type="button" class="top-btn t-micro u-anim" id="top-btn" data-surface="sodium" aria-label="返回页面顶部">返回顶部</button>
+
+  <div id="tip" role="tooltip" class="t-micro"></div>
+  <canvas id="trail-canvas" aria-hidden="true"></canvas>
+  <canvas id="wipe-canvas" aria-hidden="true"></canvas>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
